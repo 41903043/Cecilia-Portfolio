@@ -4,7 +4,7 @@
 This is my public portfolio for Telling Stories with Data at CMU!  Here's where all my cool work will go.  You should probably hire me. 
 
 # About me
-Hi! I'm Cecilia Chen (She/Her). I'm a second year student in the public policy and management program. I enjoy doing homework with listening to music, just like now. I'm glad to meet you all.
+Hi! I'm Sixuan(Cecilia) Chen (She/Her). I'm a second year student in the public policy and management program. I enjoy doing homework with listening to music, just like now. I'm glad to meet you all.
 
 # What I hope to learn
 All the things - obviously. Maybe I want to make a list of all the things.  If so, I can do so in Markdown like this: 
